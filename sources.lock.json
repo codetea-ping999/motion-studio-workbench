@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "verified_at_utc": "2026-12-30T15:23:56+00:00",
+  "items": [
+    {
+      "repo": "hypit-ai/hypit",
+      "url": "https://github.com/hypit-ai/hypit",
+      "license": "NOASSERTION",
+      "branch": "main",
+      "commit": "11ddf34c5a5f20cc17e82e9277fc879d2c371fd3",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v0.3.8",
+        "url": "https://github.com/hypit-ai/hypit/releases/tag/v0.3.8",
+        "published_at": "2026-12-07T20:01:07Z",
+        "commit": "3297121b44aec2483d73b9f9615dfd25d85e875a",
+        "readme": "README.md"
+      },
+      "id": "hypit",
+      "role": "orchestration",
+      "purpose_en": "Template-driven agent workflow for video projects",
+      "purpose_ja": "動画の構成・レンダリングをエージェントで計画する",
+      "requirements_en": "Node 22.15+ per README; optional model APIs/local backends; service accounts and charges separate.",
+      "requirements_ja": "READMEはNode 22.15以上。任意モデルAPI／ローカル。提供元の契約・課金は別。",
+      "caution_en": "Modified Apache 2.0 with additional terms: multi-tenant hosted services or commercial redistribution require permission/commercial license. Preserve required notices. Original or licensed media only; never imitate viral videos, swap identities without consent, or automate publication.",
+      "caution_ja": "独自条件付きApache 2.0。マルチテナント提供・商用再配布は個別許諾等が必要。表示義務に注意。許諾済み原素材だけ使用し、他者作品の模倣・無断顔声置換・SNS自動公開をしない。",
+      "risk": "high",
+      "verification": "metadata-readme-only"
+    },
+    {
+      "repo": "Lightricks/LTX-2",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commit": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v1.6.3",
+        "url": "https://github.com/Lightricks/LTX-2/releases/tag/v1.6.3",
+        "published_at": "2026-11-24T17:23:52Z",
+        "commit": "c3a7efb18256cba2d76cc32f5b47811d7c9ad642",
+        "readme": "README.md"
+      },
+      "id": "ltx2",
+      "role": "generation",
+      "purpose_en": "Python research/inference and LoRA toolkit for synchronized audiovisual generation",
+      "purpose_ja": "音映像同期を含む動画生成・LoRA学習用Pythonツール",
+      "requirements_en": "Current quick start uses gated LTX-2.5 22B plus encoder/VAEs/upscaler (~66 GiB downloads); optional quantization and CPU/disk offload. Linux CUDA accelerator optional; actual Apple Silicon/GPU compatibility must be tested.",
+      "requirements_ja": "現READMEのLTX-2.5 22B等は約66GiB取得、条件承認必須。量子化・CPU/disk offloadあり。Apple Silicon/各GPUは実測必須。",
+      "caution_en": "Apache 2.0 applies to code only. LTX-2.5/2.3 model terms are separate; entities at or above $10M annual aggregate revenue face paid commercial licensing conditions. Do not assume model access, commercial rights or training/redistribution rights.",
+      "caution_ja": "コードのみApache 2.0。LTX-2.5/2.3重みは別規約で年集約売上1,000万USD以上の法人等の商用利用等に有償条件。利用権・再配布・学習条件は個別確認。",
+      "risk": "high",
+      "verification": "metadata-readme-only"
+    },
+    {
+      "repo": "Lightricks/LTX-Desktop",
+      "url": "https://github.com/Lightricks/LTX-Desktop",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commit": "c2663ddb598add36b6a9964e29b737f70f494e05",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v1.3.5",
+        "url": "https://github.com/Lightricks/LTX-Desktop/releases/tag/v1.3.5",
+        "published_at": "2026-12-24T08:58:48Z",
+        "commit": "c2663ddb598add36b6a9964e29b737f70f494e05",
+        "readme": "README.md"
+      },
+      "id": "ltx-desktop",
+      "role": "generation",
+      "purpose_en": "Desktop local-generation UI around LTX models",
+      "purpose_ja": "LTXモデルのローカル生成デスクトップGUI",
+      "requirements_en": "Upstream recommended NVIDIA >=24 GB VRAM (32 GB recommended); local macOS 26+ Apple Silicon 48 GB recommended (32 GB typical minimum); 9/15 GiB CUDA and 24 GiB macOS hard checks are not quality guarantees. Gated models may require HF sign-in.",
+      "requirements_ja": "上流目安NVIDIA 24GB以上（32推奨）、ローカルmacOS 26以上Apple Silicon 48GB推奨（32GB通常下限）。低い動作チェックは品質保証ではない。HF条件承認あり。",
+      "caution_en": "Model rights separate; cloud API features, Gemini assistant metadata/thumbnails, LAN remote access, analytics default-on and auto-updates require explicit review. Disable external features before local testing.",
+      "caution_ja": "重みは別規約。クラウド機能、Geminiへのメタデータ・サムネイル送信、LAN遠隔、既定ON分析、自動更新は個別確認。ローカル検証は外部機能無効。",
+      "risk": "high",
+      "verification": "metadata-readme-only"
+    },
+    {
+      "repo": "hpcaitech/Open-Sora",
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commit": "7ad6a96a135feb81f755c84fb391818718f6beb2",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v1.3",
+        "url": "https://github.com/hpcaitech/Open-Sora/releases/tag/v1.3",
+        "published_at": "2025-02-21T02:30:05Z",
+        "commit": "b096aa3c1c59de663f1f40bf091945ee3f9ec455",
+        "readme": "README.md"
+      },
+      "id": "open-sora",
+      "role": "generation",
+      "purpose_en": "Research video model training and inference pipeline",
+      "purpose_ja": "研究向け動画モデル学習・推論基盤",
+      "requirements_en": "Main README describes Open-Sora 2.0 11B, Python 3.10/CUDA 12.1 sample, 256px single-GPU examples, 768px examples including multi-GPU. Published timings H100/H800; no consumer-GPU guarantee.",
+      "requirements_ja": "main READMEはOpen-Sora 2.0 11B、Python 3.10/CUDA 12.1例、256px単GPU例・768px複数GPUを含む例。H100/H800計測で民生GPU保証なし。",
+      "caution_en": "Repository Apache 2.0; v2 model-card metadata says Apache-2.0, but review every checkpoint, encoder and dependency for exact rights. GitHub latest release is v1.3, not v2 main. Optional OpenAI motion evaluator sends data externally; do not enable without approval.",
+      "caution_ja": "Repo Apache 2.0、v2モデルカードのライセンス表記もApache-2.0。個別重みと依存の条件必須。GitHub latestはv1.3、main v2と別。OpenAI動き評価の外部送信は承認なしにしない。",
+      "risk": "high",
+      "verification": "metadata-readme-only"
+    },
+    {
+      "repo": "OpenCut-app/editor",
+      "url": "https://github.com/OpenCut-app/editor",
+      "license": "MIT",
+      "branch": "main",
+      "commit": "e668010778568641babef2cc40be4703ae6916d6",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v0.3.0",
+        "url": "https://github.com/OpenCut-app/editor/releases/tag/v0.3.0",
+        "published_at": "2026-04-15T02:04:44Z",
+        "commit": "f4bd689f51cf12a4dd0a32f602f761be314d9686",
+        "readme": "README.md"
+      },
+      "id": "opencut",
+      "role": "editing",
+      "purpose_en": "Nonlinear editor; current main is an in-progress rewrite",
+      "purpose_ja": "動画編集GUI。現在mainは全面書き直し中",
+      "requirements_en": "Main uses proto/moon dev environment; released v0.3.0 README uses Bun/Docker and optional native Rust desktop. No claim new main API/MCP/headless works.",
+      "requirements_ja": "mainはproto/moon環境。v0.3.0はBun/Dockerと任意Rust desktop。新mainのAPI/MCP/headless稼働は未確認。",
+      "caution_en": "Main README explicitly calls Editor API, MCP and headless future features; previous editor lives in separate classic repository. Verify exact release, export/reopen and local storage.",
+      "caution_ja": "新main READMEのEditor API/MCP/headlessは将来機能。旧版classicは別Repo。正確な版で書き出し・再起動・保存先を確認。",
+      "risk": "medium",
+      "verification": "metadata-readme-only"
+    },
+    {
+      "repo": "mifi/editly",
+      "url": "https://github.com/mifi/editly",
+      "license": "MIT",
+      "branch": "master",
+      "commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+      "readme": "README.md",
+      "archived": false,
+      "latest_release_api": {
+        "tag": "v0.15.0-rc.1",
+        "url": "https://github.com/mifi/editly/releases/tag/v0.15.0-rc.1",
+        "published_at": "2025-01-19T15:06:09Z",
+        "commit": "af93372ef2b5581039f461b39dd59e538ad4ec2b",
+        "readme": "README.md"
+      },
+      "id": "editly",
+      "role": "editing",
+      "purpose_en": "JSON-described, programmatic NLE with FFmpeg",
+      "purpose_ja": "JSONで指定して動画をプログラム編集",
+      "requirements_en": "Windows/macOS/Linux, Node.js and ffmpeg/ffprobe; OpenGL/canvas native dependencies can fail. Latest GitHub release endpoint labels v0.15.0-rc.1 (RC tag, not production stability).",
+      "requirements_ja": "Windows/macOS/Linux、Node.js、ffmpeg/ffprobe。OpenGL/canvasネイティブ依存注意。latest APIはv0.15.0-rc.1（RC名称で安定保証なし）。",
+      "caution_en": "No generation model. Only original/authorized inputs. Restrict custom FFmpeg options and external media loading; review native deps, codecs and license separately.",
+      "caution_ja": "動画生成モデルなし。原作／認可済み入力のみ。FFmpeg任意引数・外部取得を制限、ネイティブ依存・コーデック条件を確認。",
+      "risk": "medium",
+      "verification": "metadata-readme-only"
+    }
+  ],
+  "additional_evidence": [
+    {
+      "id": "ltx2-license-2x",
+      "url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE-2_x"
+    },
+    {
+      "id": "ltx2-license-2",
+      "url": "https://github.com/Lightricks/LTX-2/blob/c3a7efb18256cba2d76cc32f5b47811d7c9ad642/LICENSE-2"
+    },
+    {
+      "id": "hypit-license",
+      "url": "https://github.com/hypit-ai/hypit/blob/11ddf34c5a5f20cc17e82e9277fc879d2c371fd3/LICENSE"
+    },
+    {
+      "id": "ltx25-model-card",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5/tree/69ecadd4932572caf956135d41cbcdbd697aa442",
+      "license_metadata": "other",
+      "gated": true
+    },
+    {
+      "id": "open-sora-v2-model-card",
+      "url": "https://huggingface.co/hpcai-tech/Open-Sora-v2/tree/5dd4b85059c49be387828d833060d36cb160d",
+      "license_metadata": "apache-2.0",
+      "gated": false
+    }
+  ]
+}
